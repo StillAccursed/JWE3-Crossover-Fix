@@ -1,8 +1,8 @@
 # Jurassic World Evolution 3 CrossOver Fix
 
-JWE3 1.5.6 runs on [CrossOver 26.3](#crossover-263-stable) and [CrossOver Preview 27](#crossover-preview-27) with the fixes below. MacGameFix's Wine module emulates the execution breakpoint the game expects under Rosetta. The game-local D3D12 shim then handles a heap operation that D3DMetal does not implement. See [Technical details](Docs/Technical.md) for the original graphics crash and shim design.
+The fix has been tested and confirmed working with **JWE3 1.6.2** (Steam build `27128134`), checked on **8 December 2026**. Installation instructions for [CrossOver 26.3](#crossover-263-stable) and [CrossOver Preview 27](#crossover-preview-27) are below. MacGameFix's Wine module emulates the execution breakpoint the game expects under Rosetta. The game-local D3D12 shim then handles a heap operation that D3DMetal does not implement. See [Technical details](Docs/Technical.md) for the original graphics crash and shim design.
 
-## Install for JWE3 1.5.6
+## Install for JWE3
 
 ### CrossOver 26.3 (stable)
 
@@ -49,6 +49,7 @@ Quit the game and Steam. Remove the shim or restore the DLL you backed up, then 
 
 ## Tested setup
 
+- **JWE3 1.6.2 (Steam build `27128134`)** was confirmed working with the fix on **8 December 2026**.
 - **JWE3 1.5.6 (Steam build `26407273`)** was confirmed running on stable CrossOver `26.3.0.39832` with the MacGameFix Wine module, both GPTK 4.0 beta 3 folders, the game-local shim, and the bottle's `d3d12` override set to **Native, then Builtin**.
 - **JWE3 1.5.6 (Steam build `26407273`)** opened in a direct launch with both fixes on an M4 Pro, macOS 27.2, CrossOver Preview `27.0.0.41073`, and D3DMetal 4 beta 3. The normal Steam **Play** launch after installing the module into Preview is pending verification.
 - **Earlier Steam build `25967550`** launched through Steam with the D3D12 shim alone. The menu, settings, and first campaign level worked. Camera movement, textures, and models were checked in that level.
